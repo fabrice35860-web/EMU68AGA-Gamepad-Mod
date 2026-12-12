@@ -1,0 +1,40 @@
+// Gamepad Mod de fabrice35860-web — fichier ajouté ou modifié le 12 décembre 2026.
+/dts-v1/;
+/plugin/;
+
+/ {
+    fragment@0 {
+        target-path = "/";
+        __overlay__ {
+            pad: frfpad {
+                a = "";
+                b = "";
+                x = "";
+                y = "";
+                lb = "";
+                rb = "";
+                start = "";
+                back = "";
+                guide = "";
+                rs = "";
+                lt = "";
+                rt = "";
+            };
+        };
+    };
+
+    __overrides__ {
+        A = <&pad>,"a";
+        B = <&pad>,"b";
+        X = <&pad>,"x";
+        Y = <&pad>,"y";
+        LB = <&pad>,"lb";
+        RB = <&pad>,"rb";
+        START = <&pad>,"start";
+        BACK = <&pad>,"back";
+        GUIDE = <&pad>,"guide";
+        RS = <&pad>,"rs";
+        LT = <&pad>,"lt";
+        RT = <&pad>,"rt";
+    };
+};
